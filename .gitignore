@@ -8,3 +8,4 @@ build.html
 shots/
 *.png
 .DS_Store
+.tools/

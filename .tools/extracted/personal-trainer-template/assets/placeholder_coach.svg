@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-label="Sample portrait silhouette">
-<rect width="520" height="620" fill="#E6E0D2"/>
-<circle cx="260" cy="300" r="230" fill="none" stroke="#2F5D3F" stroke-width="2" stroke-dasharray="2 10"/>
-<circle cx="260" cy="300" r="190" fill="#CFF03A"/>
-<circle cx="260" cy="250" r="64" fill="#0E1511"/>
-<path d="M110 560 C110 400 160 350 260 350 C360 350 410 400 410 560 Z" fill="#0E1511"/>
-<path d="M0 620 V520 L520 440 V620Z" fill="#2F5D3F"/>
-<rect x="40" y="560" width="440" height="6" fill="#0E1511" opacity=".0"/>
-</svg>
